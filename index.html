@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Дурень — карткова гра</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="storage.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">♠</span> Дурень</a>
+      <span id="headerPlayer" class="header-player"></span>
+    </div>
+  </header>
+  <div class="wrap">
+    <nav id="menu" aria-label="Розділи">
+      <button type="button" data-page="profile">Профіль</button>
+      <button type="button" data-page="game">Партія</button>
+      <button type="button" data-page="opponents">Суперники</button>
+      <button type="button" data-page="training">Тренування</button>
+      <button type="button" data-page="results">Рекорди</button>
+      <button type="button" data-page="settings">Налаштування</button>
+    </nav>
+    <main id="content"></main>
+    <noscript>Увімкни JavaScript, щоб грати.</noscript>
+  </div>
+</body>
+</html>
